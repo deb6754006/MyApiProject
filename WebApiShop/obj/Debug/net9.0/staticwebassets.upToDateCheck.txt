@@ -1,0 +1,10 @@
+wwwroot\home.html
+wwwroot\home.js
+wwwroot\newFile.js
+wwwroot\userDetails.html
+wwwroot\userDetails.js
+C:\Users\user1\Desktop\WebApiShop\WebApiShop\wwwroot\newFile.js
+C:\Users\user1\Desktop\WebApiShop\WebApiShop\wwwroot\userDetails.js
+C:\Users\user1\Desktop\WebApiShop\WebApiShop\wwwroot\home.html
+C:\Users\user1\Desktop\WebApiShop\WebApiShop\wwwroot\home.js
+C:\Users\user1\Desktop\WebApiShop\WebApiShop\wwwroot\userDetails.html
